@@ -70,7 +70,7 @@ library(glue)
 library(kableExtra)
 
 
-news_tbl <- readr::read_csv("docs/news.csv", 
+news_tbl <- readr::read_csv("news.csv", 
                             col_types = cols(
                               Date = col_date(format = "%m/%d/%Y"), 
                               Text = col_character(), 
