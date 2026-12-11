@@ -20,7 +20,7 @@ about:
       href: https://github.com/gabspalomo
     - icon: envelope-check
       text: University email 
-      href: mailto:gpalomo@umd.edu
+      href: mailto:mgpalomo@uvg.edu.gt
 format:
   html:
     page-layout: full
