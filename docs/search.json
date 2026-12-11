@@ -7,25 +7,25 @@
     "text": "My Digital Notebook\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nInclude attributions of phylopic silhouettes in the caption of a plot\n\n\n\n\n\n\n\n\n\n\n\nSep 18, 2023\n\n\nGabriela Palomo-Munoz\n\n\n\n\n\n\n\n\n\n\n\n\nPlacing silhouettes in base r plots using rphylopic\n\n\n\n\n\n\n\n\n\n\n\nApr 9, 2023\n\n\nGabriela Palomo-Munoz\n\n\n\n\n\n\n\n\n\n\n\n\nPlacing silhouettes inside plots (ggplot2) using rphylopic\n\n\n\n\n\n\n\n\n\n\n\nMar 29, 2023\n\n\nGabriela Palomo-Munoz\n\n\n\n\n\n\n\n\n\n\n\n\nMake your email easy to find\n\n\n\n\n\n\n\n\n\n\n\nMar 23, 2023\n\n\nGabriela Palomo-Munoz\n\n\n\n\n\n\n\n\n\n\n\n\nScientific Diagrams\n\n\n\n\n\n\n\n\n\n\n\nOct 15, 2022\n\n\nGabriela Palomo-Munoz\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome To My Digital Notebook\n\n\n\n\n\n\n\n\n\n\n\nSep 9, 2022\n\n\nGabby Palomo\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
+    "objectID": "about.html#research-interests",
+    "href": "about.html#research-interests",
     "title": "About",
-    "section": "",
-    "text": "Hello! I’m Gabby Palomo, a carnivore ecologist and data scientist. I’m an associate professor at Universidad del Valle de Guatemala since 2025. I love teaching as much as I love doing research. My work at the moment has me teaching most of the time but I still try to stay involved in a project or two. My goal is to go back to research full time in the near future. My ideal projects are those that involve modeling and data visualization in an ecological context."
+    "section": "Research interests",
+    "text": "Research interests\n\n\nMy research focuses on how human activities affect wildlife, especially mammals. I study how species respond in space and time to natural and human disturbances, and to changes in their habitats and landscapes. To do this, I combine landscape ecology, mammalian population ecology, and remote sensing to understand species demography, habitat relationships, interactions within and between species, and responses to environmental and human pressures. I’m especially interested in how ecological models can help us answer complex questions, and I love projects that pair Bayesian modeling with data visualization, whether that’s maps, graphs, or dashboards. I’m a visual thinker, and creating beautiful graphics is one of my favorite creative outlets. I’ve worked with research groups in several countries, and that kind of collaboration is where I truly thrive. I believe science is better when diverse people work together.\nThe easiest way to contact me is on BlueSky, where I’m very active, or you can send me an email to gabriella.palomo (at) gmail.com"
   },
   {
     "objectID": "about.html#blog",
     "href": "about.html#blog",
     "title": "About",
     "section": "Blog",
-    "text": "Blog\nI started this website mainly to share my projects and to host my blog, My Digital Notebook. The idea was to have one place where I could keep notes on how I’m learning R and improving my coding. I like having a centralized website with an organized collection of all my scripts, instead of having them scattered across several laptops and external hard drives. I also think others may find my code and explanations useful, so I hope this blog helps them learn too. I plan to cover everything from the most basic tasks and models to the more complex ones."
+    "text": "Blog\n\nI started this website mainly to share my projects and to host my blog, My Digital Notebook. The idea was to have one place where I could keep notes on how I’m learning R and improving my coding. I like having a centralized website with an organized collection of all my scripts, instead of having them scattered across several laptops and external hard drives. I also think others may find my code and explanations useful, so I hope this blog helps them learn too. I plan to cover everything from the most basic tasks and models to the more complex ones."
   },
   {
     "objectID": "about.html#hobbies",
     "href": "about.html#hobbies",
     "title": "About",
     "section": "Hobbies",
-    "text": "Hobbies\n\nI change them constantly. I am one of those people who can love something so deeply and go all in and then after a while I just stop, it’s like I get bored. I often think I burn my hobbies because I go all in at the beginning. However, the ones that have remained with me for years are hiking and going to museums. There is nothing I love more than just walking around in a museum. My favorites are the Pergamon Museum in Berlin, The National Gallery of Art in Washington, DC, and the Dali Museum in St Petersburg, Florida."
+    "text": "Hobbies\n\n\nI change them constantly. I am one of those people who can love something so deeply and go all in and then after a while I just stop, it’s like I get bored. I often think I burn my hobbies because I go all in at the beginning. However, the ones that have remained with me for years are hiking and going to museums. There is nothing I love more than just walking around in a museum. My favorites are the Pergamon Museum in Berlin, The National Gallery of Art in Washington, DC, and the Dali Museum in St Petersburg, Florida."
   },
   {
     "objectID": "blog/posts/attributions_rphylopic/index.html",
@@ -313,12 +313,5 @@
     "title": "CV in pictures",
     "section": "",
     "text": "My CV in pictures\n\n\n\nHere is a link to my CV but I include here photographs of everything I included as a way to represent my professional experience in pictures. Some of these were taken with a cellphone so the quality may not be ideal. The point, however, is to show some of the work I’ve done previously as well as the places where I’ve worked.\n\n\nDirector of the Botanical Garden at del Valle University\n\n2013-2017\n\n\nGuatemala, City\n\nThis Botanical Garden is housed inside del Valle University in Guatemala and it has one of the largest live orchid and bromeliad collections in the country. The collection has more than 150 different orchid species and more than 60 bromeliad species from Guatemala.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCurator of the Vertebrate Collection at Del Valle University\n\n2011-2017\n\n\nGuatemala City\n\nFor six years, I was the curator of the vertebrate collection at del Valle University in Guatemala City. Guatemala only has two Zoological Collections. I worked here as an undergrad so when the University offered me this job I jumped at the opportunity."
-  },
-  {
-    "objectID": "about.html#research-interests",
-    "href": "about.html#research-interests",
-    "title": "About",
-    "section": "Research interests",
-    "text": "Research interests\nMy research focuses on how human activities affect wildlife, especially mammals. I study how species respond in space and time to natural and human disturbances, and to changes in their habitats and landscapes. To do this, I combine landscape ecology, mammalian population ecology, and remote sensing to understand species demography, habitat relationships, interactions within and between species, and responses to environmental and human pressures. I’m especially interested in how ecological models can help us answer complex questions, and I love projects that pair Bayesian modeling with data visualization, whether that’s maps, graphs, or dashboards. I’m a visual thinker, and creating beautiful graphics is one of my favorite creative outlets. I’ve worked with research groups in several countries, and that kind of collaboration is where I truly thrive. I believe science is better when diverse people work together.\nThe easiest way to contact me is on BlueSky, where I’m very active, or you can send me an email to gabriella.palomo (at) gmail.com"
   }
 ]
