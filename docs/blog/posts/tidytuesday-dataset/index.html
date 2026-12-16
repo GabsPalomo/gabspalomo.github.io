@@ -9,7 +9,7 @@
 <meta name="author" content="Gabriela Palomo-Munoz">
 <meta name="dcterms.date" content="2026-12-15">
 
-<title>Submit a #TidyTuesday database – Gabriela Palomo</title>
+<title>Submit a #TidyTuesday dataset – Gabriela Palomo</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -219,7 +219,7 @@ cookieconsent.run({
 <header id="title-block-header" class="quarto-title-block default page-columns page-full">
   <div class="quarto-title-banner page-columns page-full">
     <div class="quarto-title column-body">
-      <h1 class="title">Submit a #TidyTuesday database</h1>
+      <h1 class="title">Submit a #TidyTuesday dataset</h1>
                                 <div class="quarto-categories">
                 <div class="quarto-category">R</div>
                 <div class="quarto-category">TidyTuesday</div>
@@ -259,18 +259,19 @@ cookieconsent.run({
    
   <ul>
   <li><a href="#have-your-dataset-ready" id="toc-have-your-dataset-ready" class="nav-link active" data-scroll-target="#have-your-dataset-ready">Have your dataset ready!</a></li>
-  <li><a href="#install-the-tidytuesday-r-package" id="toc-install-the-tidytuesday-r-package" class="nav-link" data-scroll-target="#install-the-tidytuesday-r-package">Install the <code>tidytuesday</code> R Package</a></li>
+  <li><a href="#install-the-tidytuesdayr-r-package" id="toc-install-the-tidytuesdayr-r-package" class="nav-link" data-scroll-target="#install-the-tidytuesdayr-r-package">Install the <code>tidytuesdayR</code> R package</a></li>
   <li><a href="#workflow-step-by-step-on-how-to-curate-a-dataset" id="toc-workflow-step-by-step-on-how-to-curate-a-dataset" class="nav-link" data-scroll-target="#workflow-step-by-step-on-how-to-curate-a-dataset">Workflow: step-by-step on how to curate a dataset</a>
   <ul class="collapse">
-  <li><a href="#step-1-you-need-to-have-a-github-account." id="toc-step-1-you-need-to-have-a-github-account." class="nav-link" data-scroll-target="#step-1-you-need-to-have-a-github-account.">Step 1: You need to have a GitHub account.</a></li>
+  <li><a href="#step-1-you-need-to-have-a-github-account" id="toc-step-1-you-need-to-have-a-github-account" class="nav-link" data-scroll-target="#step-1-you-need-to-have-a-github-account">Step 1: You need to have a GitHub account</a></li>
   <li><a href="#step-2-initial-instructions-tt_curate_data" id="toc-step-2-initial-instructions-tt_curate_data" class="nav-link" data-scroll-target="#step-2-initial-instructions-tt_curate_data">Step 2: Initial instructions <code>tt_curate_data()</code></a></li>
   <li><a href="#step-3-clean-the-dataset-tt_clean" id="toc-step-3-clean-the-dataset-tt_clean" class="nav-link" data-scroll-target="#step-3-clean-the-dataset-tt_clean">Step 3: Clean the dataset <code>tt_clean()</code></a></li>
   <li><a href="#step-4-save-the-dataset-only-do-this-once" id="toc-step-4-save-the-dataset-only-do-this-once" class="nav-link" data-scroll-target="#step-4-save-the-dataset-only-do-this-once">Step 4: Save the dataset (only do this once!)</a></li>
   <li><a href="#step-5-create-a-description-of-the-dataset-tt_intro" id="toc-step-5-create-a-description-of-the-dataset-tt_intro" class="nav-link" data-scroll-target="#step-5-create-a-description-of-the-dataset-tt_intro">Step 5: Create a description of the dataset <code>tt_intro()</code></a></li>
   <li><a href="#step-6-find-an-image" id="toc-step-6-find-an-image" class="nav-link" data-scroll-target="#step-6-find-an-image">Step 6: Find an image!</a></li>
+  <li><a href="#step-7-metadata-name-of-the-dataset-source-and-credits-tt_meta" id="toc-step-7-metadata-name-of-the-dataset-source-and-credits-tt_meta" class="nav-link" data-scroll-target="#step-7-metadata-name-of-the-dataset-source-and-credits-tt_meta">Step 7: Metadata: name of the dataset, source, and credits <code>tt_meta()</code></a></li>
+  <li><a href="#step-8-submit-to-github-tt_submit" id="toc-step-8-submit-to-github-tt_submit" class="nav-link" data-scroll-target="#step-8-submit-to-github-tt_submit">Step 8: Submit to GitHub! <code>tt_submit()</code></a></li>
+  <li><a href="#troubleshooting" id="toc-troubleshooting" class="nav-link" data-scroll-target="#troubleshooting">Troubleshooting</a></li>
   </ul></li>
-  <li><a href="#step-7-metadata-name-of-the-database-source-and-credits-tt_meta" id="toc-step-7-metadata-name-of-the-database-source-and-credits-tt_meta" class="nav-link" data-scroll-target="#step-7-metadata-name-of-the-database-source-and-credits-tt_meta">Step 7: Metadata: name of the database, source, and credits <code>tt_meta()</code></a></li>
-  <li><a href="#step-8-submit-to-github-tt_submit" id="toc-step-8-submit-to-github-tt_submit" class="nav-link" data-scroll-target="#step-8-submit-to-github-tt_submit">Step 8: Submit to Github! <code>tt_submit()</code></a></li>
   <li><a href="#final-recommendations" id="toc-final-recommendations" class="nav-link" data-scroll-target="#final-recommendations">Final recommendations</a></li>
   <li><a href="#end" id="toc-end" class="nav-link" data-scroll-target="#end">End</a></li>
   </ul>
@@ -283,39 +284,36 @@ cookieconsent.run({
 
 
 
+<p>The following steps only work in RStudio. I need to test this in Positron because I think there’s support in the development version.</p>
 <section id="have-your-dataset-ready" class="level2">
 <h2 class="anchored" data-anchor-id="have-your-dataset-ready">Have your dataset ready!</h2>
-<p>TidyTuesday is a weekly social data project curated by <a href="https://bsky.app/profile/jonthegeek.com">Jon Harmon</a>, whose main objective is to provide new datasets for the R and Python communities (and other languages too!) to explore and visualize. Users post their figures on social media, usually on bluesky, fosstodon, and Twitter (although not as much) using the hashtag #TidyTuesday.</p>
-<p>You can find the main <a href="https://github.com/rfordatascience/tidytuesday">repo</a> with all the databases submitted by different users like me since 2018. We have 9 years worth of datasets!!</p>
-<p>As long as a database is freely available and distributed. For example, databases from Wikipedia, government open data, open datasets published in a repository like Zenodo, or museum or library collections.</p>
+<p>TidyTuesday is a weekly social data project run by the <a href="https://dslc.io/">Data Science Learning Community</a> and curated by <a href="https://bsky.app/profile/jonthegeek.com">Jon Harmon</a>. Its main objective is to provide new datasets for the R and Python communities (and other languages too!) to explore and visualize. Users post their figures on social media, usually on Bluesky, Mastodon (for example, Fosstodon), LinkedIn, and X/Twitter (although not as much), using the hashtag #TidyTuesday.</p>
+<p>You can find the main <a href="https://github.com/rfordatascience/tidytuesday">repo</a> with all the datasets submitted by different users like me since the project started in 2018. That’s 9 years’ worth of datasets!!</p>
+<p>You can submit any dataset as long as it is freely available and can be shared. For example, datasets from Wikipedia, government open data, open datasets published in a repository like Zenodo, or museum and library collections.</p>
 <div class="callout callout-style-default callout-important callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Important
+<span class="screen-reader-only">Important</span>Requirements for a TidyTuesday dataset
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>According to Jon these are the requirements of a good database for TidyTuesday: TidyTuesday’s official instructions list these requirements for a dataset:</p>
+<p>According to TidyTuesday’s official instructions, a dataset must be:</p>
 <ul>
-<li>Free to reuse.<br>
-</li>
-<li>CSV format. It must be possible to save it as one or more CSV files, each smaller than 20MB.<br>
-</li>
-<li>You need to be able to describe every variable, either with an existing data dictionary or one you write.<br>
-</li>
-<li>Not promotional.</li>
-<li>List the dataset’s source, article and image.</li>
-<li>The cleaning script should create data frames with descriptive names, like “players” and “teams” instead of “df1” and “df2”.</li>
+<li>Publicly available and free to reuse.</li>
+<li>Saved as one or more CSV files, each smaller than 20MB.</li>
+<li>Documented: you need to be able to describe every variable, either with an existing data dictionary or one you write.</li>
+<li>Not promotional: it can’t promote a commercial business, product, or service.</li>
 </ul>
+<p>You also need to provide the dataset’s source, an article about or using the data, and at least one image. And the cleaning script should create data frames with descriptive names, like “players” and “teams” instead of “df1” and “df2”.</p>
 </div>
 </div>
 </section>
-<section id="install-the-tidytuesday-r-package" class="level2">
-<h2 class="anchored" data-anchor-id="install-the-tidytuesday-r-package">Install the <code>tidytuesday</code> R Package</h2>
-<p>The first thing you need to do is install the <a href="https://dslc-io.github.io/tidytuesdayR/"><code>tidytuesday</code> R package</a>. And then you can load it either with <code>pak</code> or <code>library()</code>.</p>
+<section id="install-the-tidytuesdayr-r-package" class="level2">
+<h2 class="anchored" data-anchor-id="install-the-tidytuesdayr-r-package">Install the <code>tidytuesdayR</code> R package</h2>
+<p>The first thing you need to do is install the <a href="https://dslc-io.github.io/tidytuesdayR/"><code>tidytuesdayR</code> R package</a>, either with <code>install.packages()</code> or <code>pak::pak()</code>, and then load it with <code>library()</code>.</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">install.packages</span>(<span class="st">"tidytuesdayR"</span>)</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(tidytuesdayR)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
@@ -324,42 +322,87 @@ Important
 <section id="workflow-step-by-step-on-how-to-curate-a-dataset" class="level2">
 <h2 class="anchored" data-anchor-id="workflow-step-by-step-on-how-to-curate-a-dataset">Workflow: step-by-step on how to curate a dataset</h2>
 <p>The tidytuesdayR website has an <a href="https://dslc-io.github.io/tidytuesdayR/articles/curating.html">article</a> on how to curate a dataset and submit it to the GitHub repo. However, I am listing here the tips and tricks I have learned submitting datasets:</p>
-<section id="step-1-you-need-to-have-a-github-account." class="level3">
-<h3 class="anchored" data-anchor-id="step-1-you-need-to-have-a-github-account.">Step 1: You need to have a GitHub account.</h3>
+<section id="step-1-you-need-to-have-a-github-account" class="level3">
+<h3 class="anchored" data-anchor-id="step-1-you-need-to-have-a-github-account">Step 1: You need to have a GitHub account</h3>
 <p>First, you have to have a GitHub account because the TidyTuesday repo lives on GitHub.</p>
-<p>I recommend you create the repo for your dataset first on your GitHub and then you can clone it to your computer using either the <code>usethis</code> package or the GitHub Desktop app to upload documents to your GitHub account.</p>
+<p>I recommend you create the repo for your dataset first on your GitHub and then clone it to your computer, using either the <code>usethis</code> package or the GitHub Desktop app, so you can upload documents to your GitHub account.</p>
+<section id="connect-r-to-your-github-account" class="level4">
+<h4 class="anchored" data-anchor-id="connect-r-to-your-github-account">Connect R to your GitHub account</h4>
+<p>Having a GitHub account is not enough: R also needs permission to work on your behalf, because in the final step you run the function <code>tt_submit()</code> which forks the TidyTuesday repo and creates the pull request for you. To give it that permission, you need a Personal Access Token (PAT). Run <code>usethis::create_github_token()</code>, which opens GitHub in your browser. Keep the default options, choose an expiration date, and copy the token (GitHub only shows it once!). Then run <code>gitcreds::gitcreds_set()</code> and paste the token when asked. Finally, run <code>usethis::git_sitrep()</code> to check that everything is connected; you can ignore anything in the “GitHub project” section.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>usethis<span class="sc">::</span><span class="fu">create_github_token</span>()</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>gitcreds<span class="sc">::</span><span class="fu">gitcreds_set</span>()</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>usethis<span class="sc">::</span><span class="fu">git_sitrep</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Your repo is your workspace, not your submission
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Your dataset repo is where you work on your dataset, but it is not what gets submitted. The submission goes through a fork (your own copy) of the TidyTuesday repo, which <code>tt_submit()</code> creates in your GitHub account for you at the end (see step 8). The two repos are not connected, so if Jon asks you to fix something after you submit, changing the files in your dataset repo won’t update the pull request. Make the changes in your <code>tt_submission</code> folder and run <code>tt_submit()</code> again, or upload the updated files to the branch in your TidyTuesday fork.</p>
+</div>
+</div>
+</section>
 </section>
 <section id="step-2-initial-instructions-tt_curate_data" class="level3">
 <h3 class="anchored" data-anchor-id="step-2-initial-instructions-tt_curate_data">Step 2: Initial instructions <code>tt_curate_data()</code></h3>
-<p>Once you have your cloned repo on your computer, then you can start curating the dataset. The function <code>tt_curate_data()</code> helps you by providing an R script with instructions on how to curate your dataset.</p>
+<p>Once you have your cloned repo on your computer, you can start curating the dataset. The function <code>tt_curate_data()</code> helps you by providing an R script with instructions on how to curate your dataset.</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">tt_curate_data</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">tt_curate_data</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <p>The instructions look like this. You don’t have to do anything with this script and can close it at the end without saving it. The idea of this script is to have all the functions you have to run throughout the process. Basically, what I am writing here in this blog post.</p>
-<p><img src="../../../blog/posts/tidytuesday-dataset/tt_curate_data.png" class="img-fluid"></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../../../blog/posts/tidytuesday-dataset/tt_curate_data.png" class="img-fluid figure-img"></p>
+<figcaption>The R script that opens when you run tt_curate_data()</figcaption>
+</figure>
+</div>
 </section>
 <section id="step-3-clean-the-dataset-tt_clean" class="level3">
 <h3 class="anchored" data-anchor-id="step-3-clean-the-dataset-tt_clean">Step 3: Clean the dataset <code>tt_clean()</code></h3>
-<p><strong>This is the most time consuming step but where you are going to have the most fun! </strong></p>
+<p><strong>This is the most time-consuming step, but it’s where you are going to have the most fun!</strong></p>
 <p>Now you are ready to start cleaning your dataset. To do that, you need to run the function <code>tt_clean()</code>.</p>
-<p>This functions does the following: 1. Creates a directory called <code>tt_submission</code> which will house all the documents you are going to submit to the github repo. 2. A script called <code>cleaning.R</code> which is where you are going to download and clean the dataset. It is highly recommended to download the data directly using different packages like <code>httr2</code> and <code>rvest</code>. Then you can use <code>dplyr</code> or <code>base</code> to clean your datasets. For example: - delete unnecesary columns - rename columns so they are easier to read - reformat the data to long format in case it is in wide format</p>
+<p>This function does the following:</p>
+<ol type="1">
+<li>Creates a directory called <code>tt_submission</code>, which will house all the documents you are going to submit to the GitHub repo.</li>
+<li>Creates a script called <code>cleaning.R</code>, which is where you are going to download and clean the dataset. It is highly recommended to download the data directly using packages like <code>httr2</code> and <code>rvest</code>. Then you can use <code>dplyr</code> or base R to clean your datasets. For example:
+<ul>
+<li>delete unnecessary columns</li>
+<li>rename columns so they are easier to read</li>
+<li>reformat the data to long format in case it is in wide format</li>
+</ul></li>
+</ol>
 <p>Remember to include all the packages you used with <code>library()</code> at the beginning of the script!!</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">tt_clean</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="fu">tt_clean</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <p>Make sure you save the script at the end once you are sure your dataset is ready to be shared.</p>
 <p>Here I recommend you check out previous datasets so you can see how they looked initially and how the curators cleaned them.</p>
 </section>
 <section id="step-4-save-the-dataset-only-do-this-once" class="level3">
 <h3 class="anchored" data-anchor-id="step-4-save-the-dataset-only-do-this-once">Step 4: Save the dataset (only do this once!)</h3>
-<p>Once you are sure your dataset is ready to be shared then you are ready to save it as a .csv file. To do that all you have to do is run the function <code>tt_save_dataset(clean_table)</code>. You only have to run this once!</p>
-<p>This function does the following: 1. It will save the table you cleaned as a .csv 2. It will open an .md file that will have the same name of your .csv file that has a description of all your variables. It’s already made for you so all you have to do is fill in the description! That’s the magic of using the <code>tidytuesdayR</code> package. Make sure the description is clear and ideally just one sentence.</p>
+<p>Once you are sure your dataset is ready to be shared, you are ready to save it as a .csv file. To do that, all you have to do is run the function <code>tt_save_dataset(clean_table)</code>. You only have to run this once because if you run it again replaces the data dictionary deleting all the descriptions you wrote before. Trust me, I learned this the hard way so beware.</p>
+<p>This function does the following:</p>
+<ol type="1">
+<li>It saves the table you cleaned as a .csv file.</li>
+<li>It opens an .md file with the same name as your .csv file, where you describe all your variables. It’s already made for you, so all you have to do is fill in the descriptions! That’s the magic of using the <code>tidytuesdayR</code> package. Make sure each description is clear and ideally just one sentence.</li>
+</ol>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="co"># clean_table is the name of the .csv file that I chose</span></span>
-<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="co"># You can name it whatever you like </span></span>
-<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a><span class="fu">tt_save_dataset</span>(clean_table)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="co"># clean_table is the name of the data frame I created in cleaning.R.</span></span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="co"># The .csv and .md files are named after it, so you can name it whatever you like</span></span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a><span class="fu">tt_save_dataset</span>(clean_table)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
-<p><img src="../../../blog/posts/tidytuesday-dataset/dictionary.png" class="img-fluid"></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../../../blog/posts/tidytuesday-dataset/dictionary.png" class="img-fluid figure-img"></p>
+<figcaption>The data dictionary .md file created by tt_save_dataset()</figcaption>
+</figure>
+</div>
 <section id="what-if-you-have-multiple-tables" class="level4">
 <h4 class="anchored" data-anchor-id="what-if-you-have-multiple-tables">What if you have multiple tables?</h4>
 <div class="callout callout-style-default callout-tip callout-titled">
@@ -372,25 +415,25 @@ Tip
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Easy you can save them all using the function <code>tt_save_dataset()</code> just make sure each one has a different name. You will be able to create a different data dictionary for each one in the .md file.</p>
+<p>Easy! You can save them all using the function <code>tt_save_dataset()</code>; just make sure each one has a different name. You will get a separate data dictionary .md file for each one.</p>
 </div>
 </div>
 </section>
 </section>
 <section id="step-5-create-a-description-of-the-dataset-tt_intro" class="level3">
 <h3 class="anchored" data-anchor-id="step-5-create-a-description-of-the-dataset-tt_intro">Step 5: Create a description of the dataset <code>tt_intro()</code></h3>
-<p>Now we have to create the description of the dataset. The function <code>tt_intro()</code> creates a file called <code>intro.md</code> and all you have to do is provide a description of the dataset that usally is in the source website or article.</p>
+<p>Now we have to create the description of the dataset. The function <code>tt_intro()</code> creates a file called <code>intro.md</code>, and all you have to do is provide a description of the dataset, which is usually on the source website or article.</p>
 <p>Jon recommends you start the description with “This week we’re exploring…”. You can also include the source.</p>
-<p>At the end of the document make sure you include questions that users can answer with a graph or map. These questions really help users see all the things they could do with your dataset so really think them through.</p>
-<p>You could also include the proper way to cite the dataset so users could include that in their graphs.</p>
+<p>At the end of the document, make sure you include questions that users can answer with a graph or map. These questions really help users see all the things they could do with your dataset, so really think them through.</p>
+<p>You could also include the proper way to cite the dataset so users can include it in their graphs.</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="fu">tt_intro</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="fu">tt_intro</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </section>
 <section id="step-6-find-an-image" class="level3">
 <h3 class="anchored" data-anchor-id="step-6-find-an-image">Step 6: Find an image!</h3>
-<p>The figures you choose to go with your database can be anything related to the topic or data represented. It doesn’t necessarily needs to be a graph or map. It is an image that is mostly to be used on social media whenever Jon publishes it.</p>
-<p>The image goes inside your tt_submission directory.</p>
+<p>The images you choose to go with your dataset can be anything related to the topic or data represented. They don’t necessarily need to be a graph or map. The image is mostly used on social media whenever Jon publishes the dataset.</p>
+<p>The image goes inside your <code>tt_submission</code> directory.</p>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -402,18 +445,22 @@ Tip
 </div>
 <div class="callout-body-container callout-body">
 <p><strong>Make sure the image is a <code>.png</code></strong></p>
-<p>You can include multiple images too!</p>
+<p>You can include up to 3 images. Just make sure it’s an image you have the rights to share or use freely.</p>
 </div>
 </div>
 </section>
-</section>
-<section id="step-7-metadata-name-of-the-database-source-and-credits-tt_meta" class="level2">
-<h2 class="anchored" data-anchor-id="step-7-metadata-name-of-the-database-source-and-credits-tt_meta">Step 7: Metadata: name of the database, source, and credits <code>tt_meta()</code></h2>
-<p>Finally, the last step before creating the pull request is providing the database metadata. Run the function <code>tt_meta()</code> which will open a document called meta.yml. In this document, all you have to do is write down the title of the article, url, source, name of the image you are using (no need to provide any paths other than the name of the image), and your credentials like full name and social media usernames.</p>
+<section id="step-7-metadata-name-of-the-dataset-source-and-credits-tt_meta" class="level3">
+<h3 class="anchored" data-anchor-id="step-7-metadata-name-of-the-dataset-source-and-credits-tt_meta">Step 7: Metadata: name of the dataset, source, and credits <code>tt_meta()</code></h3>
+<p>Finally, the last step before creating the pull request is providing the dataset’s metadata. Run the function <code>tt_meta()</code>, which will create a file called <code>meta.yaml</code>. In this file, all you have to do is write down the title of the article, its URL, the source, the name of the image you are using (no need to provide any paths, just the name of the image), and your credentials, like your full name and social media usernames.</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="fu">tt_meta</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="fu">tt_meta</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
-<p><img src="../../../blog/posts/tidytuesday-dataset/meta.png" class="img-fluid"></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../../../blog/posts/tidytuesday-dataset/meta.png" class="img-fluid figure-img"></p>
+<figcaption>The meta.yaml file created by tt_meta()</figcaption>
+</figure>
+</div>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -424,36 +471,80 @@ Tip
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Jon recommnends that you save the following info in your .Rprofile using the function <code>usethis::edit_r_profile()</code>. Here I am using Jon’s info but you have to substitute with your onw info.</p>
+<p>Jon recommends that you save the following info in your .Rprofile using the function <code>usethis::edit_r_profile()</code>. Here I am using Jon’s info, but you have to substitute it with your own.</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="co"># tidytuesdayR attribution</span></span>
-<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a><span class="fu">options</span>(</span>
-<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">tidytuesdayR.attribution =</span> <span class="st">"Jon Harmon, Data Science Learning Community"</span>,</span>
-<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">tidytuesdayR.bluesky =</span> <span class="st">"jonthegeek.com"</span>,</span>
-<span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a>  <span class="at">tidytuesdayR.linkedin =</span> <span class="st">"jonthegeek"</span>,</span>
-<span id="cb7-6"><a href="#cb7-6" aria-hidden="true" tabindex="-1"></a>  <span class="at">tidytuesdayR.mastodon =</span> <span class="st">"fosstodon.org/@jonthegeek"</span></span>
-<span id="cb7-7"><a href="#cb7-7" aria-hidden="true" tabindex="-1"></a>  </span>
-<span id="cb7-8"><a href="#cb7-8" aria-hidden="true" tabindex="-1"></a>  <span class="co"># It's not in the original article by Jon but I'm sure you could add </span></span>
-<span id="cb7-9"><a href="#cb7-9" aria-hidden="true" tabindex="-1"></a>  <span class="co"># tidytuesdayR.github = "jonthegeek"</span></span>
-<span id="cb7-10"><a href="#cb7-10" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="co"># tidytuesdayR attribution</span></span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a><span class="fu">options</span>(</span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">tidytuesdayR.attribution =</span> <span class="st">"Jon Harmon, Data Science Learning Community"</span>,</span>
+<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">tidytuesdayR.bluesky =</span> <span class="st">"jonthegeek.com"</span>,</span>
+<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a>  <span class="at">tidytuesdayR.linkedin =</span> <span class="st">"jonthegeek"</span>,</span>
+<span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a>  <span class="at">tidytuesdayR.mastodon =</span> <span class="st">"fosstodon.org/@jonthegeek"</span></span>
+<span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </div>
 </div>
 </section>
-<section id="step-8-submit-to-github-tt_submit" class="level2">
-<h2 class="anchored" data-anchor-id="step-8-submit-to-github-tt_submit">Step 8: Submit to Github! <code>tt_submit()</code></h2>
+<section id="step-8-submit-to-github-tt_submit" class="level3">
+<h3 class="anchored" data-anchor-id="step-8-submit-to-github-tt_submit">Step 8: Submit to GitHub! <code>tt_submit()</code></h3>
 <p>Okay, so by now you have all the documents you need to submit to the TidyTuesday repo. Congratulations, you made it this far!!</p>
 <p>Before you submit the pull request, be sure to be logged in to your GitHub account.</p>
-<p>Run the function <code>tt_submit()</code> which will do the following: 1. Fork the tidytuesday repo to your GitHub account 2. Create the pull request for you! Follow the prompts that appear in the pull request, leave any messages with useful info for Jon, and then you are done!</p>
+<p>Run the function <code>tt_submit()</code>, which will do the following:</p>
+<ol type="1">
+<li>Fork the tidytuesday repo to your GitHub account.</li>
+<li>Create the pull request for you! Follow the prompts that appear in the pull request, leave any messages with useful info for Jon, and then you are done!</li>
+</ol>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="fu">tt_submit</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="fu">tt_submit</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
-<p>The pull request won’t be admitted right away because Jon needs to approve it but in a few days or weeks he will let you know if it was accepted or not, or if you need to fix any documents.</p>
+</section>
+<section id="troubleshooting" class="level3">
+<h3 class="anchored" data-anchor-id="troubleshooting">Troubleshooting</h3>
+<p>The pull request won’t be accepted right away because Jon needs to approve it, but in a few days or weeks he will let you know if it was accepted or if you need to fix any documents.</p>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Warning</span>Error: GitHub API error (401): Bad credentials
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>If you get this error, GitHub rejected your token. It may have expired, been pasted incorrectly, or an old token saved in your <code>.Renviron</code> file may be overriding the new one. Run <code>Sys.getenv("GITHUB_PAT")</code>: if it prints something, open the file with <code>usethis::edit_r_environ()</code>, delete the <code>GITHUB_PAT</code> line, and restart R. Then create a new token following the steps in Step 1, choosing to replace the old credentials when <code>gitcreds::gitcreds_set()</code> asks. Run <code>gh::gh_whoami()</code> to check: if it prints your GitHub username, you’re ready to run <code>tt_submit()</code> again.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Warning</span>Error: GitHub API error (409): There are merge conflicts
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>This one got me! <code>tt_submit()</code> submits your dataset through your fork of the TidyTuesday repo (your copy at <code>github.com/your-username/tidytuesday</code>). Before creating the pull request, it tries to update your fork to match the official repo, and if your fork is out of date or has old changes, it fails with this error. In my case, I had forked the repo a long time ago and never updated it. To fix it, go to your fork on GitHub and click <strong>Sync fork</strong>. If it says there are conflicts, choose <strong>Discard commits</strong> so your fork matches the official repo again (if you have changes in your fork that you want to keep, save them in a new branch first). Once my fork was synced, <code>tt_submit()</code> worked!</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Warning
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>You may get an “incomplete final line” warning on meta.yaml: harmless. To fix it, just add an empty line at the end of the file.</p>
+</div>
+</div>
+</section>
 </section>
 <section id="final-recommendations" class="level2">
 <h2 class="anchored" data-anchor-id="final-recommendations">Final recommendations</h2>
-<p>Finding datasets is a lot of fun. Think about things you like or that you work with and see if you can find datasets available online. You will be surprised at the amount of data already floating around in the web.</p>
-<p>Make sure you search the TidyTuesday datasets to see if your data has already been submitted, but you may find surprising that the most basic datasets are not there arlready. For example, last week Time Magazine named the Person of the Year for 2026. I immediately started thinking questions like how many women have been named POTY? How many are in Science (my field)? I bet the majority are US Presidents, am I right to assume this? And so bam! It hit me, I need a database to explore these questions… TidyTuesday sure has it…. oh it’s not in there! I went to Wikipedia and of course they have a very basic list but it had enough info to help me answer my questions. I submitted that dataset following these steps, Jon aproved it, and it is this <a href="https://github.com/rfordatascience/tidytuesday/tree/main/data/2026/2026-12-15">week’s TidyTuesday dataset!</a>.</p>
+<p>Finding datasets is a lot of fun. Think about things you like or that you work with and see if you can find datasets available online. You will be surprised at the amount of data already floating around on the web.</p>
+<p>Make sure you search the TidyTuesday datasets to see if your data has already been submitted, but you may be surprised to find that some of the most basic datasets are not there already. For example, last week Time magazine named its Person of the Year for 2026. I immediately started thinking of questions like: How many women have been named POTY? How many are in science (my field)? I bet the majority are US presidents, am I right? And bam! It hit me: I need a dataset to explore these questions… TidyTuesday surely has it…. oh, it’s not in there! I went to Wikipedia, and of course they have a very basic list, but it had enough info to help me answer my questions. I submitted that dataset following these steps, Jon approved it, and it is <a href="https://github.com/rfordatascience/tidytuesday/tree/main/data/2026/2026-12-15">this week’s TidyTuesday dataset!</a></p>
 </section>
 <section id="end" class="level2">
 <h2 class="anchored" data-anchor-id="end">End</h2>
