@@ -4,7 +4,35 @@
     "href": "blog.html",
     "title": "My Digital Notebook",
     "section": "",
-    "text": "My Digital Notebook\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nInclude attributions of phylopic silhouettes in the caption of a plot\n\n\n\n\n\n\n\n\n\n\n\nSep 18, 2023\n\n\nGabriela Palomo-Munoz\n\n\n\n\n\n\n\n\n\n\n\n\nPlacing silhouettes in base r plots using rphylopic\n\n\n\n\n\n\n\n\n\n\n\nApr 9, 2023\n\n\nGabriela Palomo-Munoz\n\n\n\n\n\n\n\n\n\n\n\n\nPlacing silhouettes inside plots (ggplot2) using rphylopic\n\n\n\n\n\n\n\n\n\n\n\nMar 29, 2023\n\n\nGabriela Palomo-Munoz\n\n\n\n\n\n\n\n\n\n\n\n\nMake your email easy to find\n\n\n\n\n\n\n\n\n\n\n\nMar 23, 2023\n\n\nGabriela Palomo-Munoz\n\n\n\n\n\n\n\n\n\n\n\n\nScientific Diagrams\n\n\n\n\n\n\n\n\n\n\n\nOct 15, 2022\n\n\nGabriela Palomo-Munoz\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome To My Digital Notebook\n\n\n\n\n\n\n\n\n\n\n\nSep 9, 2022\n\n\nGabby Palomo\n\n\n\n\n\nNo matching items"
+    "text": "My Digital Notebook\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSubmit a #TidyTuesday database\n\n\n\n\n\n\n\n\n\n\n\nDec 15, 2026\n\n\nGabriela Palomo-Munoz\n\n\n\n\n\n\n\n\n\n\n\n\nInclude attributions of phylopic silhouettes in the caption of a plot\n\n\n\n\n\n\n\n\n\n\n\nSep 18, 2023\n\n\nGabriela Palomo-Munoz\n\n\n\n\n\n\n\n\n\n\n\n\nPlacing silhouettes in base r plots using rphylopic\n\n\n\n\n\n\n\n\n\n\n\nApr 9, 2023\n\n\nGabriela Palomo-Munoz\n\n\n\n\n\n\n\n\n\n\n\n\nPlacing silhouettes inside plots (ggplot2) using rphylopic\n\n\n\n\n\n\n\n\n\n\n\nMar 29, 2023\n\n\nGabriela Palomo-Munoz\n\n\n\n\n\n\n\n\n\n\n\n\nMake your email easy to find\n\n\n\n\n\n\n\n\n\n\n\nMar 23, 2023\n\n\nGabriela Palomo-Munoz\n\n\n\n\n\n\n\n\n\n\n\n\nScientific Diagrams\n\n\n\n\n\n\n\n\n\n\n\nOct 15, 2022\n\n\nGabriela Palomo-Munoz\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome To My Digital Notebook\n\n\n\n\n\n\n\n\n\n\n\nSep 9, 2022\n\n\nGabby Palomo\n\n\n\n\n\n\n\n\n\n\n\n\nPost With Code\n\n\n\n\n\n\n\n\n\n\n\nSep 8, 2022\n\n\nHarlow Malloc\n\n\n\n\n\nNo matching items\n Back to top"
+  },
+  {
+    "objectID": "teaching/Courses/teaching.html",
+    "href": "teaching/Courses/teaching.html",
+    "title": "Teaching & Talks",
+    "section": "",
+    "text": "No matching items"
+  },
+  {
+    "objectID": "teaching/Courses/teaching.html#workshops",
+    "href": "teaching/Courses/teaching.html#workshops",
+    "title": "Teaching & Talks",
+    "section": "",
+    "text": "No matching items"
+  },
+  {
+    "objectID": "teaching/Courses/teaching.html#talks",
+    "href": "teaching/Courses/teaching.html#talks",
+    "title": "Teaching & Talks",
+    "section": "Talks",
+    "text": "Talks\nTitle of talk Conference name, City � Year Slides � Recording\nAnother talk …"
+  },
+  {
+    "objectID": "teaching/Courses/teaching.html#courses-that-i-have-taught",
+    "href": "teaching/Courses/teaching.html#courses-that-i-have-taught",
+    "title": "Teaching & Talks",
+    "section": "Courses that I have taught",
+    "text": "Courses that I have taught\nCourse name (Instructor) University � Semesters taught Short description of the course."
   },
   {
     "objectID": "about.html#research-interests",
@@ -126,18 +154,32 @@
     "text": "If you are a researcher, one of my biggest pieces of advice is to make a website. It doesn’t matter if you are just starting grad school or have already graduated. The main idea behind having a website is to control how other researchers —or the media, potential employers, etc.— may find you. And then, of course, so that you can have all your papers readily available, as well as your CV/resume, etc. However, if you DO NOT have a website or have been postponing it because why do it today if you can do it tomorrow, then at least make sure other researchers can easily find ways to contact you.\nLast week, I emailed a group of researchers about a possible collaboration with me. I could find everyone’s email within seconds EXCEPT for one. I kept looking, but after 7 minutes I gave up, which meant that I wouldn’t be able to contact him/her and they would lose the opportunity to be in this collaboration -or at least to know about it even if they decline to be involved. So I started thinking about ways to make your email public without necessarily having a website.\nHere, I give you some ideas on how to make your email easy to find without having to create a website.\n\n\nIf you don’t have an (ORCID ID)[orcid.org] then I suggest you start one today. Basically, it’s like having a website for academics who publish but without photos. Every time you publish a paper, it will appear listed on your orcid website. In their website, orcid states that ‘You can connect your iD with your professional information — affiliations, grants, publications, peer review, and more.’. Another great thing is that you can have all the ways in which your name may appear on a publication. For example, if your name is Andrew but sometimes people call you Andy or Drew then you can list them all here so that your publications can be linked here no matter the way your name was spelled.\nGreat! How do you make your email be visible here?\n\nOn orcid’s website, you can control if you want all or just some of your emails public (green circle), only visible to orcid users who have logged in (yellow circle with a key), or private, which is visible only to you (red circle with lock). Having a public orcid profile means that whenever someone googles you, they see your orcid page as one of the top searches, and right at the top left corner is your email.\n\n\n\nAnother easy solution is to ask your advisor to include your email on his/her website. Chances are they already have one with a list of all the people working in his lab and a brief description of each one. If anyone googles you they can find your advisor’s website with your name, email, and information listed there.\n\n\n\nI went to grad school at the School of Natural Resources at the University of Nebraska Lincoln. On their website, they have a list of all their students, faculty, and staff. They have the option for students to have some information other than just their names listed on their website. So essentially, if you are a student, you have access to having a mini-website with a one-paragraph bio, email, CV/resume, list of publications, research interests, and a picture. Most schools will have something similar, so I encourage you to ask your school or look into it if it’s possible. My guess is that you’d just have to write an email to whoever is in charge of maintaining the website, including a picture of yourself and the rest of the information that you wish to appear on their website. An email is an easy thing to write, no?\n\n\n\nIf you use r or python chances are you have a github account. You can have a profile on your github so that you include a short bio of yourself, ways to contact you, a picture, your research interests, etc. This is my github profile.\n\nIf you notice, I have icons for all the ways in which you can contact me: Twitter, email, my website. Like I mentioned earlier, I control the narrative of how I present myself. So even if you don’t have any repositories yet on your github account, you can at least have your profile ready!\nHere’s a video showing you step-by-step instructions on how to create a github profile and more ways to customize it here.\n\nAnd that’s it! I’ve given you 4 easy ways to make your email easy to find for other researchers/employers, etc. Hope you find them useful.\nAlso, I didn’t leave the researcher out. I asked a friend for his email so I included him in the invitation to the paper. However, he didn’t reply. Maybe his email is not current or is not interested.\nGabby"
   },
   {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Gabriela Palomo",
+    "section": "",
+    "text": "Back to top"
+  },
+  {
     "objectID": "projects/dataviz.html",
     "href": "projects/dataviz.html",
     "title": "Data Visualization",
     "section": "",
-    "text": "Data Visualization\n\n\n\n\n\n\n2024-01-30: Groundhog day\n\n\n\n\n\n\n\n2024-02-06: UNESCO heritage sites\n\n\n\n\n\n\n\n2024-02-13: Valentine’s Day\n\n\n\n\n\n\n\n\n\n\n\n2024-02-20: ISC Grants\n\n\n\n\n\n\n\n2024-03-05: Trashwheeler"
+    "text": "Data Visualization\n\n\n\n\n\n\n2024-01-30: Groundhog day\n\n\n\n\n\n\n\n2024-02-06: UNESCO heritage sites\n\n\n\n\n\n\n\n2024-02-13: Valentine’s Day\n\n\n\n\n\n\n\n\n\n\n\n2024-02-20: ISC Grants\n\n\n\n\n\n\n\n2024-03-05: Trashwheeler\n\n\n\n\n\n\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Gabriela Palomo",
+    "section": "",
+    "text": "Figure 1: \n\n\n\n\nMy research focuses on how human activities affect wildlife, especially mammals. I study how species respond in space and time to natural and human disturbances, and to changes in their habitats and landscapes. To do this, I combine landscape ecology, mammalian population ecology, and remote sensing to understand species demography, habitat relationships, interactions within and between species, and responses to environmental and human pressures. I’m especially interested in how ecological models can help us answer complex questions, and I love projects that pair Bayesian modeling with data visualization, whether that’s maps, graphs, or dashboards. I’m a visual thinker, and creating beautiful graphics is one of my favorite creative outlets. I’ve worked with research groups in several countries, and that kind of collaboration is where I truly thrive. I believe science is better when diverse people work together.\nThe easiest way to contact me is on BlueSky, where I’m very active, or you can send me an email to gabriella.palomo (at) gmail.com"
   },
   {
     "objectID": "old_404.html",
     "href": "old_404.html",
     "title": "Page Not Found",
     "section": "",
-    "text": "The page you requested cannot be found (perhaps it was moved or renamed).\nYou may want to try searching to find the page’s new location."
+    "text": "The page you requested cannot be found (perhaps it was moved or renamed).\nYou may want to try searching to find the page’s new location.\n\n\n\n Back to top"
   },
   {
     "objectID": "index.html",
@@ -179,7 +221,7 @@
     "href": "blog/posts/welcome/index.html",
     "title": "Welcome To My Digital Notebook",
     "section": "",
-    "text": "Welcome to my blog! I decided to name it My Digital Notebook because I am used to take notes on notebooks whenever I’m reading a book or learning a new topic. For example, the notebook here is my Spatial Analysis in R notebook where I keep all my notes regarding this topic, for example, from reading a book chapter or watching a YouTube video, etc. That included code. This is not efficient for two reasons, first because I am constantly moving and need to keep as few things as I can, and second because code is not analogue! So I decided to create a blog to keep all my scripts perfectly organized so I can reference them in the future and have my code ready for whenever I need it instead of rummaging through my folders in external hard drives.\n\n\n\n\n\n\nMy Spatial Ecology Notebook\n\n\n\n\n\n\n\nMy GEE Notebbok\n\n\n\n\n\nI also think that some of these scripts may be useful to others to learn or improve their code. I would also love to write posts with others so I can have the opportunity to learn from others too. I think this could be a good space to have that.\nThanks for reading!\nG"
+    "text": "Welcome to my blog! I decided to name it My Digital Notebook because I am used to take notes on notebooks whenever I’m reading a book or learning a new topic. For example, the notebook here is my Spatial Analysis in R notebook where I keep all my notes regarding this topic, for example, from reading a book chapter or watching a YouTube video, etc. That included code. This is not efficient for two reasons, first because I am constantly moving and need to keep as few things as I can, and second because code is not analogue! So I decided to create a blog to keep all my scripts perfectly organized so I can reference them in the future and have my code ready for whenever I need it instead of rummaging through my folders in external hard drives.\n\n\n\n\n\n\nMy Spatial Ecology Notebook\n\n\n\n\n\n\n\nMy GEE Notebbok\n\n\n\n\n\nI also think that some of these scripts may be useful to others to learn or improve their code. I would also love to write posts with others so I can have the opportunity to learn from others too. I think this could be a good space to have that.\nThanks for reading!\nG\n\n\n\n Back to top"
   },
   {
     "objectID": "blog/posts/rphylopic_baser/index.html",
@@ -308,10 +350,143 @@
     "text": "2014\n\n\nPalomo-Munoz, Gabriela, Garcia-Anleu, Rony, Ponce-Santizo, Gabriela, Moreira Ramirez, Jose. (2014). Abundancia, densidad y patrones de adividad de ocelotes (Leopardus pardalis) utilizando trampas camara en el Biotopo Protegido Dos Lagunas, Peten, Guatemala. Revista de la Universidad del Valle de Guatemala. https://www.uvg.edu.gt/servicios/volumen-29/"
   },
   {
+    "objectID": "teaching/Workshops/workshops.html",
+    "href": "teaching/Workshops/workshops.html",
+    "title": "Gabriela Palomo",
+    "section": "",
+    "text": "Back to top"
+  },
+  {
     "objectID": "cv.html",
     "href": "cv.html",
     "title": "CV in pictures",
     "section": "",
-    "text": "My CV in pictures\n\n\n\nHere is a link to my CV but I include here photographs of everything I included as a way to represent my professional experience in pictures. Some of these were taken with a cellphone so the quality may not be ideal. The point, however, is to show some of the work I’ve done previously as well as the places where I’ve worked.\n\n\nDirector of the Botanical Garden at del Valle University\n\n2013-2017\n\n\nGuatemala, City\n\nThis Botanical Garden is housed inside del Valle University in Guatemala and it has one of the largest live orchid and bromeliad collections in the country. The collection has more than 150 different orchid species and more than 60 bromeliad species from Guatemala.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCurator of the Vertebrate Collection at Del Valle University\n\n2011-2017\n\n\nGuatemala City\n\nFor six years, I was the curator of the vertebrate collection at del Valle University in Guatemala City. Guatemala only has two Zoological Collections. I worked here as an undergrad so when the University offered me this job I jumped at the opportunity."
+    "text": "My CV in pictures\n\n\n\nHere is a link to my CV but I include here photographs of everything I included as a way to represent my professional experience in pictures. Some of these were taken with a cellphone so the quality may not be ideal. The point, however, is to show some of the work I’ve done previously as well as the places where I’ve worked.\n\n\nDirector of the Botanical Garden at del Valle University\n\n2013-2017\n\n\nGuatemala, City\n\nThis Botanical Garden is housed inside del Valle University in Guatemala and it has one of the largest live orchid and bromeliad collections in the country. The collection has more than 150 different orchid species and more than 60 bromeliad species from Guatemala.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCurator of the Vertebrate Collection at Del Valle University\n\n2011-2017\n\n\nGuatemala City\n\nFor six years, I was the curator of the vertebrate collection at del Valle University in Guatemala City. Guatemala only has two Zoological Collections. I worked here as an undergrad so when the University offered me this job I jumped at the opportunity.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "teaching/Courses/courses.html",
+    "href": "teaching/Courses/courses.html",
+    "title": "Teaching & Talks",
+    "section": "",
+    "text": "No matching items"
+  },
+  {
+    "objectID": "teaching/Courses/courses.html#workshops",
+    "href": "teaching/Courses/courses.html#workshops",
+    "title": "Teaching & Talks",
+    "section": "",
+    "text": "No matching items"
+  },
+  {
+    "objectID": "teaching/Courses/courses.html#talks",
+    "href": "teaching/Courses/courses.html#talks",
+    "title": "Teaching & Talks",
+    "section": "Talks",
+    "text": "Talks\nTitle of talk Conference name, City � Year Slides � Recording\nAnother talk …"
+  },
+  {
+    "objectID": "teaching/Courses/courses.html#courses-that-i-have-taught",
+    "href": "teaching/Courses/courses.html#courses-that-i-have-taught",
+    "title": "Teaching & Talks",
+    "section": "Courses that I have taught",
+    "text": "Courses that I have taught\nCourse name (Instructor) University � Semesters taught Short description of the course."
+  },
+  {
+    "objectID": "teaching/Talks/talks.html",
+    "href": "teaching/Talks/talks.html",
+    "title": "Gabriela Palomo",
+    "section": "",
+    "text": "Back to top"
+  },
+  {
+    "objectID": "research.html#research-interests",
+    "href": "research.html#research-interests",
+    "title": "Gabriela Palomo",
+    "section": "",
+    "text": "Figure 1: \n\n\n\n\nMy research focuses on how human activities affect wildlife, especially mammals. I study how species respond in space and time to natural and human disturbances, and to changes in their habitats and landscapes. To do this, I combine landscape ecology, mammalian population ecology, and remote sensing to understand species demography, habitat relationships, interactions within and between species, and responses to environmental and human pressures. I’m especially interested in how ecological models can help us answer complex questions, and I love projects that pair Bayesian modeling with data visualization, whether that’s maps, graphs, or dashboards. I’m a visual thinker, and creating beautiful graphics is one of my favorite creative outlets. I’ve worked with research groups in several countries, and that kind of collaboration is where I truly thrive. I believe science is better when diverse people work together.\nThe easiest way to contact me is on BlueSky, where I’m very active, or you can send me an email to gabriella.palomo (at) gmail.com"
+  },
+  {
+    "objectID": "blog/posts/tidytuesday-dataset/index.html#install-the-tidytuesday-r-package",
+    "href": "blog/posts/tidytuesday-dataset/index.html#install-the-tidytuesday-r-package",
+    "title": "Submit a #TidyTuesday database",
+    "section": "Install the tidytuesday R Package",
+    "text": "Install the tidytuesday R Package\nThe first thing you need to do is install the tidytuesday R package. And then you can load it either with pak or library().\n\ninstall.packages(\"tidytuesdayR\")\nlibrary(tidytuesdayR)"
+  },
+  {
+    "objectID": "blog/posts/tidytuesday-dataset/index.html#workflow",
+    "href": "blog/posts/tidytuesday-dataset/index.html#workflow",
+    "title": "Submit a #TidyTuesday database",
+    "section": "Workflow",
+    "text": "Workflow\nThe tidytuesdayR website has an article on how to curate a dataset and submit it to the GitHub repo. However, I am listing here the tips and tricks I have learned submitting datasets.\n\n\n\n\n\n\nTip\n\n\n\nMake sure the image is a .png !\nThe figures you use to go with your database can be anything related to the topic the data represents and not necessarily a graph or map. It is an image that is mostly to be used on social media whenever Jon publishes it."
+  },
+  {
+    "objectID": "blog/posts/tidytuesday-dataset/index.html#final-recommendations",
+    "href": "blog/posts/tidytuesday-dataset/index.html#final-recommendations",
+    "title": "Submit a #TidyTuesday database",
+    "section": "Final recommendations",
+    "text": "Final recommendations\nFinding datasets is a lot of fun. Think about things you like or that you work with and see if you can find datasets available online. You will be surprised at the amount of data already floating around in the web.\nMake sure you search the TidyTuesday datasets to see if your data has already been submitted, but you may find surprising that the most basic datasets are not there arlready. For example, last week Time Magazine named the Person of the Year for 2026. I immediately started thinking questions like how many women have been named POTY? How many are in Science (my field)? I bet the majority are US Presidents, am I right to assume this? And so bam! It hit me, I need a database to explore these questions… TidyTuesday sure has it…. oh it’s not in there! I went to Wikipedia and of course they have a very basic list but it had enough info to help me answer my questions. I submitted that dataset following these steps, Jon aproved it, and it is this week’s TidyTuesday dataset!."
+  },
+  {
+    "objectID": "blog/posts/tidytuesday-dataset/index.html",
+    "href": "blog/posts/tidytuesday-dataset/index.html",
+    "title": "Submit a #TidyTuesday database",
+    "section": "",
+    "text": "TidyTuesday is a weekly social data project curated by Jon Harmon, whose main objective is to provide new datasets for the R and Python communities (and other languages too!) to explore and visualize. Users post their figures on social media, usually on bluesky, fosstodon, and Twitter (although not as much) using the hashtag #TidyTuesday.\nYou can find the main repo with all the databases submitted by different users like me since 2018. We have 9 years worth of datasets!!\nAs long as a database is freely available and distributed. For example, databases from Wikipedia, government open data, open datasets published in a repository like Zenodo, or museum or library collections.\n\n\n\n\n\n\nImportant\n\n\n\nAccording to Jon these are the requirements of a good database for TidyTuesday: TidyTuesday’s official instructions list these requirements for a dataset:\n\nFree to reuse.\n\nCSV format. It must be possible to save it as one or more CSV files, each smaller than 20MB.\n\nYou need to be able to describe every variable, either with an existing data dictionary or one you write.\n\nNot promotional.\nList the dataset’s source, article and image.\nThe cleaning script should create data frames with descriptive names, like “players” and “teams” instead of “df1” and “df2”."
+  },
+  {
+    "objectID": "blog/posts/tidytuesday-dataset/index.html#have-your-database-ready",
+    "href": "blog/posts/tidytuesday-dataset/index.html#have-your-database-ready",
+    "title": "Submit a #TidyTuesday database",
+    "section": "",
+    "text": "TidyTuesday is a weekly social data project curated by Jon Harmon, whose main objective is to provide new datasets for the R and Python communities (and other languages too!) to explore and visualize. Users post their figures on social media, usually on bluesky, fosstodon, and Twitter (although not as much) using the hashtag #TidyTuesday.\nYou can find the main repo with all the databases submitted by different users like me since 2018. We have 9 years worth of datasets!!\nAs long as a database is freely available and distributed. For example, databases from Wikipedia, government open data, open datasets published in a repository like Zenodo, or museum or library collections.\n\n\n\n\n\n\nImportant\n\n\n\nAccording to Jon these are the requirements of a good database for TidyTuesday: TidyTuesday’s official instructions list these requirements for a dataset:\n\nFree to reuse.\n\nCSV format. It must be possible to save it as one or more CSV files, each smaller than 20MB.\n\nYou need to be able to describe every variable, either with an existing data dictionary or one you write.\n\nNot promotional.\nList the dataset’s source, article and image.\nThe cleaning script should create data frames with descriptive names, like “players” and “teams” instead of “df1” and “df2”."
+  },
+  {
+    "objectID": "blog/posts/tidytuesday-dataset/index.html#have-your-dataset-ready",
+    "href": "blog/posts/tidytuesday-dataset/index.html#have-your-dataset-ready",
+    "title": "Submit a #TidyTuesday database",
+    "section": "",
+    "text": "TidyTuesday is a weekly social data project curated by Jon Harmon, whose main objective is to provide new datasets for the R and Python communities (and other languages too!) to explore and visualize. Users post their figures on social media, usually on bluesky, fosstodon, and Twitter (although not as much) using the hashtag #TidyTuesday.\nYou can find the main repo with all the databases submitted by different users like me since 2018. We have 9 years worth of datasets!!\nAs long as a database is freely available and distributed. For example, databases from Wikipedia, government open data, open datasets published in a repository like Zenodo, or museum or library collections.\n\n\n\n\n\n\nImportant\n\n\n\nAccording to Jon these are the requirements of a good database for TidyTuesday: TidyTuesday’s official instructions list these requirements for a dataset:\n\nFree to reuse.\n\nCSV format. It must be possible to save it as one or more CSV files, each smaller than 20MB.\n\nYou need to be able to describe every variable, either with an existing data dictionary or one you write.\n\nNot promotional.\nList the dataset’s source, article and image.\nThe cleaning script should create data frames with descriptive names, like “players” and “teams” instead of “df1” and “df2”."
+  },
+  {
+    "objectID": "blog/posts/tidytuesday-dataset/index.html#workflow-step-by-step-on-how-to-curate-a-dataset",
+    "href": "blog/posts/tidytuesday-dataset/index.html#workflow-step-by-step-on-how-to-curate-a-dataset",
+    "title": "Submit a #TidyTuesday database",
+    "section": "Workflow: step-by-step on how to curate a dataset",
+    "text": "Workflow: step-by-step on how to curate a dataset\nThe tidytuesdayR website has an article on how to curate a dataset and submit it to the GitHub repo. However, I am listing here the tips and tricks I have learned submitting datasets:\n\nStep 1: You need to have a GitHub account.\nFirst, you have to have a GitHub account because the TidyTuesday repo lives on GitHub.\nI recommend you create the repo for your dataset first on your GitHub and then you can clone it to your computer using either the usethis package or the GitHub Desktop app to upload documents to your GitHub account.\n\n\nStep 2: Initial instructions tt_curate_data()\nOnce you have your cloned repo on your computer, then you can start curating the dataset. The function tt_curate_data() helps you by providing an R script with instructions on how to curate your dataset.\n\ntt_curate_data()\n\nThe instructions look like this. You don’t have to do anything with this script and can close it at the end without saving it. The idea of this script is to have all the functions you have to run throughout the process. Basically, what I am writing here in this blog post.\n\n\n\nStep 3: Clean the dataset tt_clean()\nThis is the most time consuming step but where you are going to have the most fun! \nNow you are ready to start cleaning your dataset. To do that, you need to run the function tt_clean().\nThis functions does the following: 1. Creates a directory called tt_submission which will house all the documents you are going to submit to the github repo. 2. A script called cleaning.R which is where you are going to download and clean the dataset. It is highly recommended to download the data directly using different packages like httr2 and rvest. Then you can use dplyr or base to clean your datasets. For example: - delete unnecesary columns - rename columns so they are easier to read - reformat the data to long format in case it is in wide format\nRemember to include all the packages you used with library() at the beginning of the script!!\n\ntt_clean()\n\nMake sure you save the script at the end once you are sure your dataset is ready to be shared.\nHere I recommend you check out previous datasets so you can see how they looked initially and how the curators cleaned them.\n\n\nStep 4: Save the dataset (only do this once!)\nOnce you are sure your dataset is ready to be shared then you are ready to save it as a .csv file. To do that all you have to do is run the function tt_save_dataset(clean_table). You only have to run this once!\nThis function does the following: 1. It will save the table you cleaned as a .csv 2. It will open an .md file that will have the same name of your .csv file that has a description of all your variables. It’s already made for you so all you have to do is fill in the description! That’s the magic of using the tidytuesdayR package. Make sure the description is clear and ideally just one sentence.\n\n# clean_table is the name of the .csv file that I chose\n# You can name it whatever you like \ntt_save_dataset(clean_table)\n\n\n\nWhat if you have multiple tables?\n\n\n\n\n\n\nTip\n\n\n\nEasy you can save them all using the function tt_save_dataset() just make sure each one has a different name. You will be able to create a different data dictionary for each one in the .md file.\n\n\n\n\n\nStep 5: Create a description of the dataset tt_intro()\nNow we have to create the description of the dataset. The function tt_intro() creates a file called intro.md and all you have to do is provide a description of the dataset that usally is in the source website or article.\nJon recommends you start the description with “This week we’re exploring…”. You can also include the source.\nAt the end of the document make sure you include questions that users can answer with a graph or map. These questions really help users see all the things they could do with your dataset so really think them through.\nYou could also include the proper way to cite the dataset so users could include that in their graphs.\n\ntt_intro()\n\n\n\nStep 6: Find an image!\nThe figures you choose to go with your database can be anything related to the topic or data represented. It doesn’t necessarily needs to be a graph or map. It is an image that is mostly to be used on social media whenever Jon publishes it.\nThe image goes inside your tt_submission directory.\n\n\n\n\n\n\nTip\n\n\n\nMake sure the image is a .png\nYou can include multiple images too!"
+  },
+  {
+    "objectID": "blog/posts/tidytuesday-dataset/index.html#step-7-submit-to-github",
+    "href": "blog/posts/tidytuesday-dataset/index.html#step-7-submit-to-github",
+    "title": "Submit a #TidyTuesday database",
+    "section": "Step 7: Submit to GitHub!",
+    "text": "Step 7: Submit to GitHub!\n\n\n\n\n\n\nTip\n\n\n\nMake sure the image is a .png !\nThe figures you use to go with your database can be anything related to the topic the data represents and not necessarily a graph or map. It is an image that is mostly to be used on social media whenever Jon publishes it."
+  },
+  {
+    "objectID": "blog/posts/tidytuesday-dataset/index.html#step-7-name-of-the-database-source-and-credits-tt_meta",
+    "href": "blog/posts/tidytuesday-dataset/index.html#step-7-name-of-the-database-source-and-credits-tt_meta",
+    "title": "Submit a #TidyTuesday database",
+    "section": "Step 7: Name of the database, source, and credits tt_meta()",
+    "text": "Step 7: Name of the database, source, and credits tt_meta()\nFinally, the last step before creating the pull request. Run the function tt_meta() which will open a document called meta.yml. In this document, all you have to do is write down the title of the article, url, source, name of the image you are using (no need to provide any paths other than the name of the image), and your credentials like full name and social media usernames.\n\ntt_meta()"
+  },
+  {
+    "objectID": "blog/posts/tidytuesday-dataset/index.html#step-8-submit-to-github-tt_submit",
+    "href": "blog/posts/tidytuesday-dataset/index.html#step-8-submit-to-github-tt_submit",
+    "title": "Submit a #TidyTuesday database",
+    "section": "Step 8: Submit to Github! tt_submit()",
+    "text": "Step 8: Submit to Github! tt_submit()\nOkay, so by now you have all the documents you need to submit to the TidyTuesday repo. Congratulations, you made it this far!!\nBefore you submit the pull request, be sure to be logged in to your GitHub account.\nRun the function tt_submit() which will do the following: 1. Fork the tidytuesday repo to your GitHub account 2. Create the pull request for you! Follow the prompts that appear in the pull request, leave any messages with useful info for Jon, and then you are done!\n\ntt_submit()\n\nThe pull request won’t be admitted right away because Jon needs to approve it but in a few days or weeks he will let you know if it was accepted or not, or if you need to fix any documents."
+  },
+  {
+    "objectID": "blog/posts/tidytuesday-dataset/index.html#step-7-metadata-name-of-the-database-source-and-credits-tt_meta",
+    "href": "blog/posts/tidytuesday-dataset/index.html#step-7-metadata-name-of-the-database-source-and-credits-tt_meta",
+    "title": "Submit a #TidyTuesday database",
+    "section": "Step 7: Metadata: name of the database, source, and credits tt_meta()",
+    "text": "Step 7: Metadata: name of the database, source, and credits tt_meta()\nFinally, the last step before creating the pull request is providing the database metadata. Run the function tt_meta() which will open a document called meta.yml. In this document, all you have to do is write down the title of the article, url, source, name of the image you are using (no need to provide any paths other than the name of the image), and your credentials like full name and social media usernames.\n\ntt_meta()\n\n\n\n\n\n\n\n\nTip\n\n\n\nJon recommnends that you save the following info in your .Rprofile using the function usethis::edit_r_profile(). Here I am using Jon’s info but you have to substitute with your onw info.\n\n# tidytuesdayR attribution\noptions(\n  tidytuesdayR.attribution = \"Jon Harmon, Data Science Learning Community\",\n  tidytuesdayR.bluesky = \"jonthegeek.com\",\n  tidytuesdayR.linkedin = \"jonthegeek\",\n  tidytuesdayR.mastodon = \"fosstodon.org/@jonthegeek\"\n  \n  # It's not in the original article by Jon but I'm sure you could add \n  # tidytuesdayR.github = \"jonthegeek\"\n)"
+  },
+  {
+    "objectID": "blog/posts/tidytuesday-dataset/index.html#end",
+    "href": "blog/posts/tidytuesday-dataset/index.html#end",
+    "title": "Submit a #TidyTuesday database",
+    "section": "End",
+    "text": "End"
   }
 ]

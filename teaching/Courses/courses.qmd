@@ -1,0 +1,29 @@
+---
+title: "Teaching & Talks"
+toc: true
+listing:
+  id: workshops
+  contents: teaching/workshops
+  sort: "date desc"
+  categories: false
+---
+
+## Workshops
+
+:::{#workshops}
+:::
+
+## Talks
+
+**Title of talk**
+Conference name, City · Year
+[Slides](link) · [Recording](link)
+
+**Another talk**
+...
+
+## Courses that I have taught
+
+**Course name** (Instructor)
+University · Semesters taught
+Short description of the course.

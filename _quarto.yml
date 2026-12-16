@@ -8,26 +8,36 @@ website:
   title: "Gabriela Palomo"
   page-navigation: true
   open-graph: true
+  back-to-top-navigation: true
   twitter-card: 
     creator: "@gabbspalomo"
   navbar:
-    background: "#069494"
-    search: true
+    foreground: white # text color 
+    background: "#85CED1" # background color
+    search: true # have a search bar 
     right:
-      - text: "Home"
-        href: index.qmd
-      - text: "Blog"
-        href: blog.qmd
+      # - text: "Home"
+      #   href: index.qmd
+      - text: "Research"
+        href: research.qmd 
       - text: "Data Viz"
         href: projects/dataviz.qmd
       - text: "Publications"
         href: publications.qmd
-      - text: "Talks"
-        href: talks.qmd
-      - text: "Workshops"
-        href: workshops.qmd
-      - text: "Teaching"
-        href: teaching.qmd
+      - text: "Teaching & Talks"
+        menu: 
+        - href: teaching/Courses/courses.qmd
+          text: "Courses"
+        - href: teaching/Workshops/workshops.qmd
+          text: "Workshops"
+        - href: teaching/Talks/talks.qmd
+          text: "Talks"
+      - text: "Blog"
+        href: blog.qmd
+      # - text: "Workshops"
+      #   href: workshops.qmd
+      # - text: "Teaching"
+      #   href: teaching.qmd
       - text: "About"
         href: about.qmd
       

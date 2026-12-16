@@ -2,12 +2,22 @@
   {
     "listing": "/blog.html",
     "items": [
+      "/blog/posts/tidytuesday-dataset/index.html",
       "/blog/posts/attributions_rphylopic/index.html",
       "/blog/posts/rphylopic_baser/index.html",
       "/blog/posts/rphylopic_ggplot2/index.html",
       "/blog/posts/make_email_easy_to_find/index.html",
       "/blog/posts/scientific-diagrams/index.html",
-      "/blog/posts/welcome/index.html"
+      "/blog/posts/welcome/index.html",
+      "/blog/posts/post-with-code/index.html"
     ]
+  },
+  {
+    "listing": "/teaching/Courses/teaching.html",
+    "items": []
+  },
+  {
+    "listing": "/teaching/Courses/courses.html",
+    "items": []
   }
 ]
