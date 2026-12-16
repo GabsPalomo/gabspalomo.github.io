@@ -3,7 +3,10 @@ title: "Submit a #TidyTuesday dataset"
 image: tt_logo.png
 author: "Gabriela Palomo-Munoz"
 date: "2026-12-15"
-categories: [R, TidyTuesday, GitHub, data]
+html: 
+  toc: true
+  toc-depth: 4
+categories: [R, TidyTuesday, GitHub, datasets]
 # draft: true
 ---
 
@@ -11,13 +14,11 @@ The following steps only work in RStudio. I need to test this in Positron becaus
 
 ## Have your dataset ready!
 
-TidyTuesday is a weekly social data project run by the [Data Science Learning Community](https://dslc.io/) and curated by [Jon Harmon](https://bsky.app/profile/jonthegeek.com). Its main objective is to provide new datasets for the R and Python communities (and other languages too!) to explore and visualize. Users post their figures on social media, usually on Bluesky, Mastodon (for example, Fosstodon), LinkedIn, and X/Twitter (although not as much), using the hashtag #TidyTuesday.
+TidyTuesday is a weekly social data project run by the [Data Science Learning Community](https://dslc.io/) and curated by [Jon Harmon](https://bsky.app/profile/jonthegeek.com). Its main objective is to provide new datasets for mainly the R and Python communities (but you can use other languages too!) to explore and visualize. Users post their figures on social media, usually on Bluesky, Mastodon, LinkedIn, and X/Twitter (although not as much anymore), using the hashtag #TidyTuesday.
 
-You can find the main [repo](https://github.com/rfordatascience/tidytuesday) with all the datasets submitted by different users like me since the project started in 2018. That's 9 years' worth of datasets!!
+You can find the main [repo](https://github.com/rfordatascience/tidytuesday) with 9 years worth of datasets submitted by different users (like me!). You can submit any dataset as long as it is freely available. For example, datasets from Wikipedia, government open data, open datasets published in a repository like Zenodo, or museum and library collections.
 
-You can submit any dataset as long as it is freely available and can be shared. For example, datasets from Wikipedia, government open data, open datasets published in a repository like Zenodo, or museum and library collections.
-
-::: {.callout-important}
+::: {.callout-important collapse="true" title="Requirements for a TidyTuesday dataset"}
 
 ## Requirements for a TidyTuesday dataset
 
@@ -26,9 +27,9 @@ According to TidyTuesday's official instructions, a dataset must be:
   - Publicly available and free to reuse.
   - Saved as one or more CSV files, each smaller than 20MB.
   - Documented: you need to be able to describe every variable, either with an existing data dictionary or one you write.
-  - Not promotional: it can't promote a commercial business, product, or service.
+  - It can't promote a commercial business, product, or service.
 
-You also need to provide the dataset's source, an article about or using the data, and at least one image. And the cleaning script should create data frames with descriptive names, like "players" and "teams" instead of "df1" and "df2".
+You also need to provide the dataset's source, an article that either talks about the data or uses it, and at least one image. The cleaning script should create data frames with descriptive names, like "players" and "teams" instead of "df1" and "df2".
 
 :::
 
@@ -45,7 +46,7 @@ library(tidytuesdayR)
 
 ## Workflow: step-by-step on how to curate a dataset
 
-The tidytuesdayR website has an [article](https://dslc-io.github.io/tidytuesdayR/articles/curating.html) on how to curate a dataset and submit it to the GitHub repo. However, I am listing here the tips and tricks I have learned submitting datasets:
+The tidytuesdayR website has an [article](https://dslc-io.github.io/tidytuesdayR/articles/curating.html) on how to curate a dataset and submit it to the GitHub repo. However, I am listing here the **tips and tricks** I have learned submitting datasets:
 
 ### Step 1: You need to have a GitHub account
 
@@ -63,24 +64,25 @@ gitcreds::gitcreds_set()
 usethis::git_sitrep()
 ```
 
+If you decide to use GitHub desktop then the process is much simpler. I can write another blog post on how to do it, just send me a message. 
+
 ::: {.callout-note}
 
 ## Your repo is your workspace, not your submission
 
-Your dataset repo is where you work on your dataset, but it is not what gets submitted. The submission goes through a fork (your own copy) of the TidyTuesday repo, which `tt_submit()` creates in your GitHub account for you at the end (see step 8). The two repos are not connected, so if Jon asks you to fix something after you submit, changing the files in your dataset repo won't update the pull request. Make the changes in your `tt_submission` folder and run `tt_submit()` again, or upload the updated files to the branch in your TidyTuesday fork.
+Your dataset repo is where you work on your dataset, but it is not what gets submitted. The submission goes through a fork (your own copy) of the TidyTuesday repo, which `tt_submit()` creates in your GitHub account for you at the end (see step 8). The two repos are not connected, so if Jon asks you to fix something after you submit, changing the files in your dataset repo won't update the pull request. Make the changes in your `tt_submission` folder and run `tt_submit()` again, or upload the updated files to the branch in your TidyTuesday fork. This takes a bit of practice if you are new to GitHub but Jon is very gracious about this. 
 
 :::
 
 ### Step 2: Initial instructions `tt_curate_data()`
 
-Once you have your cloned repo on your computer, you can start curating the dataset. The function `tt_curate_data()` helps you by providing an R script with instructions on how to curate your dataset.
-
+Once you have your cloned repo on your computer, you can start curating the dataset. The function `tt_curate_data()` helps you by providing an R script with instructions for all the steps you need to follow to curate the dataset.
 
 ```{r, eval=FALSE}
 tt_curate_data()
 ```
 
-The instructions look like this. You don't have to do anything with this script and can close it at the end without saving it. The idea of this script is to have all the functions you have to run throughout the process. Basically, what I am writing here in this blog post.
+The instructions look like this (see below). You don't have to do anything with this script and can close it at the end without saving it. The idea is to have the instructions with the functions you need to run. It's basically the instructions that I am writing here in this blog post, but with a lot less details which is why I am documenting the process here.
 
 ![The R script that opens when you run tt_curate_data()](/blog/posts/tidytuesday-dataset/tt_curate_data.png)
 
@@ -91,32 +93,27 @@ The instructions look like this. You don't have to do anything with this script 
 
 Now you are ready to start cleaning your dataset. To do that, you need to run the function `tt_clean()`.
 
-This function does the following:
-
-  1. Creates a directory called `tt_submission`, which will house all the documents you are going to submit to the GitHub repo.
-  2. Creates a script called `cleaning.R`, which is where you are going to download and clean the dataset. It is highly recommended to download the data directly using packages like `httr2` and `rvest`. Then you can use `dplyr` or base R to clean your datasets. For example:
-      - delete unnecessary columns
-      - rename columns so they are easier to read
-      - reformat the data to long format in case it is in wide format
-
-Remember to include all the packages you used with `library()` at the beginning of the script!!
-
 ```{r, eval=FALSE}
 tt_clean()
 ```
 
-Make sure you save the script at the end once you are sure your dataset is ready to be shared.
-
-Here I recommend you check out previous datasets so you can see how they looked initially and how the curators cleaned them.
-
-### Step 4: Save the dataset (only do this once!)
-
-Once you are sure your dataset is ready to be shared, you are ready to save it as a .csv file. To do that, all you have to do is run the function `tt_save_dataset(clean_table)`. You only have to run this once because if you run it again replaces the data dictionary deleting all the descriptions you wrote before. Trust me, I learned this the hard way so beware. 
-
 This function does the following:
 
-  1. It saves the table you cleaned as a .csv file.
-  2. It opens an .md file with the same name as your .csv file, where you describe all your variables. It's already made for you, so all you have to do is fill in the descriptions! That's the magic of using the `tidytuesdayR` package. Make sure each description is clear and ideally just one sentence.
+  1. Creates a directory called `tt_submission`, which will house all the documents you are going to submit to the GitHub repo.
+  2. Creates a script called `cleaning.R`, which is where you are going to have the code that shows how to clean the dataset. The end product will be at least one dataframe with your clean data. It is highly recommended to download the data directly using packages like `httr2` and `rvest`. Then you can use `dplyr` or base R to clean the data. For example:
+      - delete unnecessary columns
+      - rename columns so they are easier to read
+      - reformat the data to long format in case it is in wide format
+
+Remember to include all the packages you loaded with `library()` at the beginning of the script!!
+
+Make sure you save the script at the end once you are sure your dataset is ready to be shared.
+
+Here, I recommend you check out previous submissions to the TidyTuesday repo so you can see how the curators cleaned them.
+
+### Step 4: Save the dataset (only do this once!) `tt_save_dataset()`
+
+Once you are sure your dataset is ready to be shared, you are ready to save it as a .csv file. To do that, run the function `tt_save_dataset()`. You only have to run this once because if you run it again you will replace the data dictionary file and delete all the descriptions you wrote before. Trust me, I learned this the hard way so beware. 
 
 ```{r, eval= FALSE}
 # clean_table is the name of the data frame I created in cleaning.R.
@@ -124,22 +121,24 @@ This function does the following:
 tt_save_dataset(clean_table)
 ```
 
+This function does the following:
+
+  1. It saves the table you cleaned as a .csv file with the name you included as an argument. In the example above, I named it `clean table`.
+  2. It opens an .md file (same name as your .csv file) where you describe all your variables. It's already made for you, so all you have to do is fill in the descriptions! That's the magic of using the `tidytuesdayR` package. Make sure each description is clear and concise (one sentence or phrase).
 
 ![The data dictionary .md file created by tt_save_dataset()](/blog/posts/tidytuesday-dataset/dictionary.png)
 
-#### What if you have multiple tables?
+:::{.callout-tip title="Working with Multiple datasets"}
 
-:::{.callout-tip}
+## What if you end up with multiple dataframes?
 
-Easy! You can save them all using the function `tt_save_dataset()`; just make sure each one has a different name. You will get a separate data dictionary .md file for each one.
+Easy! You can save them all using the function `tt_save_dataset()` for each one; just make sure you use different names. You will get a separate data dictionary .md file for each one.
 
 :::
 
 ### Step 5: Create a description of the dataset `tt_intro()`
 
-Now we have to create the description of the dataset. The function `tt_intro()` creates a file called `intro.md`, and all you have to do is provide a description of the dataset, which is usually on the source website or article.
-
-Jon recommends you start the description with "This week we're exploring...". You can also include the source.
+Now we have to create the description of the dataset. The function `tt_intro()` creates a file called `intro.md`, and all you have to do is provide a description of the dataset, which is usually on the source website or article. Jon recommends you start the description with "This week we're exploring...". You can also include the source.
 
 At the end of the document, make sure you include questions that users can answer with a graph or map. These questions really help users see all the things they could do with your dataset, so really think them through.
 
@@ -152,16 +151,16 @@ tt_intro()
 
 ### Step 6: Find an image!
 
-The images you choose to go with your dataset can be anything related to the topic or data represented. They don't necessarily need to be a graph or map. The image is mostly used on social media whenever Jon publishes the dataset.
+The images you choose to go with your dataset can be anything related to the topic or data represented and don't necessarily need to be a graph or map. The image is mostly used on social media whenever Jon publishes the dataset.
 
-The image goes inside your `tt_submission` directory.
+The image or images go inside your `tt_submission` directory.
 
 
 ::: {.callout-tip}
 
 **Make sure the image is a `.png`**
 
-You can include up to 3 images. Just make sure it's an image you have the rights to share or use freely.
+You can include up to 3 images. Just make sure it's an image you have the rights to share and use freely.
 
 :::
 
@@ -208,9 +207,9 @@ Run the function `tt_submit()`, which will do the following:
 tt_submit()
 ```
 
-### Troubleshooting  
+## Troubleshooting  
 
-The pull request won't be accepted right away because Jon needs to approve it, but in a few days or weeks he will let you know if it was accepted or if you need to fix any documents.
+The pull request won't be accepted right away because Jon needs to approve it, but in a few days or weeks he will let you know if it was accepted or if you need to fix anything.
 
 ::: {.callout-warning}
 
@@ -237,8 +236,10 @@ You may get an "incomplete final line" warning on meta.yaml: harmless. To fix it
 
 ## Final recommendations
 
-Finding datasets is a lot of fun. Think about things you like or that you work with and see if you can find datasets available online. You will be surprised at the amount of data already floating around on the web.
+Finding datasets is a lot of fun. Think about things you like or that you work with and see if you can find datasets on those topics available online. You will be surprised at the amount of data already floating around that nobody has found before. Just make sure they are free to use and share. This is very important! 
 
-Make sure you search the TidyTuesday datasets to see if your data has already been submitted, but you may be surprised to find that some of the most basic datasets are not there already. For example, last week Time magazine named its Person of the Year for 2026. I immediately started thinking of questions like: How many women have been named POTY? How many are in science (my field)? I bet the majority are US presidents, am I right? And bam! It hit me: I need a dataset to explore these questions... TidyTuesday surely has it.... oh, it's not in there! I went to Wikipedia, and of course they have a very basic list, but it had enough info to help me answer my questions. I submitted that dataset following these steps, Jon approved it, and it is [this week's TidyTuesday dataset!](https://github.com/rfordatascience/tidytuesday/tree/main/data/2026/2026-12-15)
+Also, make sure you search the TidyTuesday repo to see if your data has already been submitted. However, you may be surprised to find that some of the most basic datasets are not there already. For example, last week Time magazine named its Person of the Year for 2026. I immediately started thinking of questions like: "How many women have been named POTY? How many are in science (my field)? I bet the majority are US presidents, right? And bam! It hit me: I need a dataset to explore these questions... TidyTuesday surely has it.... oh, it's not in there!". So I went to Wikipedia and of course they have a very basic list, but it had enough info to help me answer my questions. I submitted that dataset following these steps, Jon approved it, and it is [this week's TidyTuesday dataset!](https://github.com/rfordatascience/tidytuesday/tree/main/data/2026/2026-12-15)
+
+This is indeed a very cool way to practice and learn new R skills. I highly encourage you to try to find and curate datasets for TidyTuesday. 
 
 ## End
