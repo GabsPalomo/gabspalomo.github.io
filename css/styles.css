@@ -1,4 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
+
 /*-- scss:defaults --*/
 $body-bg: #F0F4F5;      // page background
+$code-block-bg: #d2d4dc; // code block background 
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Source+Sans+3:wght@400;600&family=Fira+Code&display=swap');
+
+body {
+  font-family: 'Source Sans 3', sans-serif !important;
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+h1, h2, h3, h4, h5, h6,
+.title, .quarto-title .title,
+.navbar-brand, .navbar-title {
+  font-family: 'Montserrat', sans-serif !important;
+  text-transform: none !important;
+  letter-spacing: normal !important;
+  font-weight: 600 !important;
+}
+
+code, pre, .sourceCode {
+  font-family: 'Fira Code', monospace !important;
+}
 
 /*-- scss:rules --*/
+ 
+
+.navbar .nav-link {
+  font-size: 1.0rem !important;
+}
+
+.navbar-brand, .navbar-title {
+  font-size: 1.5rem !important;
+}
+
+.dropdown-item {
+  font-size: 1rem !important;
+} 
+
